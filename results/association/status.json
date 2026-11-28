@@ -1,0 +1,30 @@
+{
+  "phase": "complete",
+  "time": "2026-11-23T00:45:40.740852+08:00",
+  "pid": 751646,
+  "finished": [
+    "full_s42",
+    "no_multi_s42",
+    "no_bce_s42",
+    "no_rank_s42",
+    "multi_0p5_s42",
+    "multi_2p0_s42",
+    "bce_0p25_s42",
+    "multi_0p25_s42",
+    "rank_0p5_s42",
+    "bce_0p5_s42",
+    "rank_0p25_s42",
+    "bce_2p0_s42",
+    "rank_2p0_s42",
+    "bce_0p25_s43",
+    "full_s44",
+    "bce_0p25_s44",
+    "full_s43",
+    "margin_0p3_s42",
+    "margin_0p05_s42"
+  ],
+  "failed": [],
+  "total": 19,
+  "protected_sources_unchanged": true,
+  "no_B_or_Figure5_change": true
+}

@@ -1,0 +1,182 @@
+{
+  "complete": true,
+  "records": 60,
+  "statistics": [
+    {
+      "processed_events_pct": 20,
+      "configuration": "w/o permissions",
+      "n": 6,
+      "time_mean_s": 36.373540497811824,
+      "time_sd_s": 0.36039331327207835,
+      "time_ci95_low_s": 35.99533091048391,
+      "time_ci95_high_s": 36.75175008513974,
+      "rss_mean_mib": 544.90625,
+      "rss_sd_mib": 3.586471910069665,
+      "rss_max_mib": 549.5546875
+    },
+    {
+      "processed_events_pct": 20,
+      "configuration": "JANUS",
+      "n": 6,
+      "time_mean_s": 41.9520928444108,
+      "time_sd_s": 0.2552337557365929,
+      "time_ci95_low_s": 41.684241444636314,
+      "time_ci95_high_s": 42.219944244185285,
+      "rss_mean_mib": 640.4928385416666,
+      "rss_sd_mib": 2.3316712408813953,
+      "rss_max_mib": 644.5859375
+    },
+    {
+      "processed_events_pct": 40,
+      "configuration": "w/o permissions",
+      "n": 6,
+      "time_mean_s": 78.73301627964247,
+      "time_sd_s": 0.5754975455378439,
+      "time_ci95_low_s": 78.12906864468239,
+      "time_ci95_high_s": 79.33696391460255,
+      "rss_mean_mib": 546.6100260416666,
+      "rss_sd_mib": 2.906690382321169,
+      "rss_max_mib": 549.5546875
+    },
+    {
+      "processed_events_pct": 40,
+      "configuration": "JANUS",
+      "n": 6,
+      "time_mean_s": 91.07840678371333,
+      "time_sd_s": 0.5299278972905138,
+      "time_ci95_low_s": 90.52228156172153,
+      "time_ci95_high_s": 91.63453200570514,
+      "rss_mean_mib": 644.7975260416666,
+      "rss_sd_mib": 6.166853384679379,
+      "rss_max_mib": 652.1875
+    },
+    {
+      "processed_events_pct": 60,
+      "configuration": "w/o permissions",
+      "n": 6,
+      "time_mean_s": 119.63378874231906,
+      "time_sd_s": 0.5159690691432207,
+      "time_ci95_low_s": 119.0923124120762,
+      "time_ci95_high_s": 120.17526507256191,
+      "rss_mean_mib": 548.7845052083334,
+      "rss_sd_mib": 1.8807551919268055,
+      "rss_max_mib": 551.47265625
+    },
+    {
+      "processed_events_pct": 60,
+      "configuration": "JANUS",
+      "n": 6,
+      "time_mean_s": 138.3893806033302,
+      "time_sd_s": 1.1454176473634852,
+      "time_ci95_low_s": 137.18733850162116,
+      "time_ci95_high_s": 139.59142270503926,
+      "rss_mean_mib": 646.6516927083334,
+      "rss_sd_mib": 7.107414915523981,
+      "rss_max_mib": 654.95703125
+    },
+    {
+      "processed_events_pct": 80,
+      "configuration": "w/o permissions",
+      "n": 6,
+      "time_mean_s": 158.26388401270378,
+      "time_sd_s": 0.5340784017604213,
+      "time_ci95_low_s": 157.7034031033977,
+      "time_ci95_high_s": 158.82436492200986,
+      "rss_mean_mib": 553.455078125,
+      "rss_sd_mib": 2.4147333589496416,
+      "rss_max_mib": 556.8828125
+    },
+    {
+      "processed_events_pct": 80,
+      "configuration": "JANUS",
+      "n": 6,
+      "time_mean_s": 182.33383861288894,
+      "time_sd_s": 1.313969468441728,
+      "time_ci95_low_s": 180.95491222297102,
+      "time_ci95_high_s": 183.71276500280686,
+      "rss_mean_mib": 650.0162760416666,
+      "rss_sd_mib": 6.907388823962144,
+      "rss_max_mib": 657.8515625
+    },
+    {
+      "processed_events_pct": 100,
+      "configuration": "w/o permissions",
+      "n": 6,
+      "time_mean_s": 203.66583803470712,
+      "time_sd_s": 0.8084821055729343,
+      "time_ci95_low_s": 202.81738809890075,
+      "time_ci95_high_s": 204.5142879705135,
+      "rss_mean_mib": 561.341796875,
+      "rss_sd_mib": 4.480209404274798,
+      "rss_max_mib": 568.828125
+    },
+    {
+      "processed_events_pct": 100,
+      "configuration": "JANUS",
+      "n": 6,
+      "time_mean_s": 235.68932550951527,
+      "time_sd_s": 1.703742628092862,
+      "time_ci95_low_s": 233.90135727438457,
+      "time_ci95_high_s": 237.47729374464598,
+      "rss_mean_mib": 664.6028645833334,
+      "rss_sd_mib": 5.591315520053547,
+      "rss_max_mib": 672.77734375
+    }
+  ],
+  "paired": [
+    {
+      "processed_events_pct": 20,
+      "n_pairs": 6,
+      "mean_delta_s": 5.578552346598978,
+      "sd_delta_s": 0.3419079624978589,
+      "ci95_low_s": 5.219741945189505,
+      "ci95_high_s": 5.937362748008451,
+      "ratio_of_mean_time_overhead_pct": 15.336841754336717
+    },
+    {
+      "processed_events_pct": 40,
+      "n_pairs": 6,
+      "mean_delta_s": 12.345390504070869,
+      "sd_delta_s": 0.7178639811491735,
+      "ci95_low_s": 11.592038457655306,
+      "ci95_high_s": 13.098742550486431,
+      "ratio_of_mean_time_overhead_pct": 15.680068016475746
+    },
+    {
+      "processed_events_pct": 60,
+      "n_pairs": 6,
+      "mean_delta_s": 18.75559186101115,
+      "sd_delta_s": 1.2525447048699754,
+      "ci95_low_s": 17.4411268071576,
+      "ci95_high_s": 20.0700569148647,
+      "ratio_of_mean_time_overhead_pct": 15.67750387092488
+    },
+    {
+      "processed_events_pct": 80,
+      "n_pairs": 6,
+      "mean_delta_s": 24.069954600185156,
+      "sd_delta_s": 1.5214309737487968,
+      "ci95_low_s": 22.473310712691518,
+      "ci95_high_s": 25.666598487678794,
+      "ratio_of_mean_time_overhead_pct": 15.20874756129016
+    },
+    {
+      "processed_events_pct": 100,
+      "n_pairs": 6,
+      "mean_delta_s": 32.02348747480816,
+      "sd_delta_s": 1.986038558802925,
+      "ci95_low_s": 29.939267828992712,
+      "ci95_high_s": 34.1077071206236,
+      "ratio_of_mean_time_overhead_pct": 15.723543910859995
+    }
+  ],
+  "same_checkpoint_and_word2vec": true,
+  "same_edge_width": 4,
+  "no_retraining": true,
+  "full_nll_reproduced": true,
+  "no_original_results_changed": true,
+  "scope": "fixed JANUS backbone efficiency ablation; NOT independently trained Runtime-only detection result",
+  "timing": "validation replay including evidence reads/state work; excludes imports/load/first-val-run warmup and association precompute",
+  "rss": "whole fresh process cumulative ru_maxrss; same model assets retained in both arms, not minimal unloaded deployment RSS",
+  "warning": "Six repetitions on one shared host; affinity is not isolation. Fusion timer is nested in forward and must not be added twice. No speedup or overhead sign is assumed."
+}

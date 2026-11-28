@@ -1,0 +1,17 @@
+{
+  "values": {
+    "kube-linter": {
+      "native_any_failed_check": 0.0,
+      "benign_q85": 5.0,
+      "benign_q99": 6.0
+    },
+    "kubescape": {
+      "native_any_failed_check": 0.0,
+      "benign_q85": 8.0,
+      "benign_q99": 9.0
+    }
+  },
+  "val_nodes": 54,
+  "strict_greater": true,
+  "test_labels_used": false
+}

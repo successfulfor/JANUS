@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-28",
+  "secret_pattern_findings": 0,
+  "source_unit_tests_passed": 28,
+  "runtime_methods_recomputed": 6,
+  "labeled_nodes_per_method": 20495,
+  "association_runs_checked": 19,
+  "association_windows_hashed": 1872,
+  "efficiency_checkpoints_checked": 60,
+  "portable_lexical_matches_frozen_results": true,
+  "portable_neural_matches_seed42_results": true,
+  "raw_captures_credentials_weights_and_databases_excluded": true,
+  "original_experiment_files_modified": false,
+  "publication_status": "not inferred from local validation; consult remote Git refs"
+}

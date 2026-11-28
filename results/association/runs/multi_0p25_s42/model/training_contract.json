@@ -1,0 +1,30 @@
+{
+  "arguments": {
+    "batch_size": 24,
+    "device": "cpu",
+    "diagnostics_dir": "${PROJECT_ROOT}/results/association_feature_disjoint_20261122/runs/multi_0p25_s42/diagnostics",
+    "dim": 128,
+    "epochs": 50,
+    "hard_margin": 0.15,
+    "hard_negative_ratio": 0.5,
+    "lambda_bce": 1.0,
+    "lambda_multi": 0.25,
+    "lambda_rank": 1.0,
+    "learning_rate": 0.001,
+    "operation_supervision": false,
+    "output_dir": "${PROJECT_ROOT}/results/association_feature_disjoint_20261122/runs/multi_0p25_s42/model",
+    "pair_dir": "${PROJECT_ROOT}/results/association_feature_disjoint_20261122/dataset/training_input",
+    "seed": 42,
+    "static_features": null,
+    "steps_per_epoch": null,
+    "temperature": 0.12,
+    "validation_only": true
+  },
+  "bce_score": "max_chunk(z @ v / temperature)",
+  "operation_auxiliary": null,
+  "ranking_score": "unscaled cosine; contrastive logits multiplied by temperature",
+  "selection": "fixed final epoch; training-only inputs; no calibration/evaluation selection",
+  "static_features_sha256": null,
+  "test_evaluated": false,
+  "version": "v4_bce_temperature_consistent_v2"
+}

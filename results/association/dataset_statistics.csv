@@ -1,0 +1,4 @@
+split,windows,execution_groups,unique_features,positive_windows,queries,pairs,positive_pairs,negative_pairs,token_count,oov_tokens,variants
+training,936,468,61,468,13,12168,468,11700,198006,0,kubectl:credential;kubectl:direct
+calibration,468,234,31,234,13,6084,234,5850,10509,936,https:credential
+evaluation,468,234,41,234,13,6084,234,5850,9561,936,https:direct

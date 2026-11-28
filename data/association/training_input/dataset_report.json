@@ -1,0 +1,8 @@
+{
+  "feature_version": "provenance-causal-prefix-v5",
+  "prefix_actor_policy": "observed_process_v1",
+  "splits_read": [
+    "training"
+  ],
+  "windows": 936
+}

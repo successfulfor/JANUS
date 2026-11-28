@@ -1,0 +1,13 @@
+parameter,value,scope,precision,recall,f1,mcc,auprc,recall_at_1,mrr,calibration_val_f1,round_holdout_f1_mean,source
+dim,64,A train/validation,0.48283261802575106,1.0,0.6512301013024602,,,1.0,1.0,1.0,1.0,${PROJECT_ROOT}/results/hyperparameters/paper_v1/A_dim_64
+dim,128,A train/validation,0.4826599928494816,1.0,0.6510730648661683,,,1.0,1.0,1.0,1.0,${PROJECT_ROOT}/results/full_experiment/association_prefix_observed_actor_v1
+dim,256,A train/validation,0.4831782390837509,1.0,0.6515444015444015,,,1.0,1.0,1.0,1.0,${PROJECT_ROOT}/results/hyperparameters/paper_v1/A_dim_256
+temperature,0.07,A train/validation,0.4831782390837509,1.0,0.6515444015444015,,,1.0,1.0,1.0,1.0,${PROJECT_ROOT}/results/hyperparameters/paper_v1/A_temperature_0.07
+temperature,0.12,A train/validation,0.4826599928494816,1.0,0.6510730648661683,,,1.0,1.0,1.0,1.0,${PROJECT_ROOT}/results/full_experiment/association_prefix_observed_actor_v1
+temperature,0.2,A train/validation,0.48300536672629696,1.0,0.6513872135102533,,,1.0,1.0,1.0,1.0,${PROJECT_ROOT}/results/hyperparameters/paper_v1/A_temperature_0.2
+hard_negative_ratio,0.25,A train/validation,0.4831782390837509,1.0,0.6515444015444015,,,1.0,1.0,1.0,1.0,${PROJECT_ROOT}/results/hyperparameters/paper_v1/A_hard_negative_ratio_0.25
+hard_negative_ratio,0.5,A train/validation,0.4826599928494816,1.0,0.6510730648661683,,,1.0,1.0,1.0,1.0,${PROJECT_ROOT}/results/full_experiment/association_prefix_observed_actor_v1
+hard_negative_ratio,0.75,A train/validation,0.48300536672629696,1.0,0.6513872135102533,,,1.0,1.0,1.0,1.0,${PROJECT_ROOT}/results/hyperparameters/paper_v1/A_hard_negative_ratio_0.75
+inference_neighbors,10,"B fixed full test, benign-val threshold",0.27143738433066006,0.5732899022801303,0.3684320703370316,0.32366972017779505,0.1958861656201687,,,,,${PROJECT_ROOT}/results/hyperparameters/paper_v1/B_neighbors_10
+inference_neighbors,20,"B fixed full test, benign-val threshold",0.2732938610158928,0.5713355048859935,0.3697301854974705,0.3247494797032294,0.19631857336025577,,,,,${PROJECT_ROOT}/results/full_experiment/observed_actor_prior_source_full_v1
+inference_neighbors,40,"B fixed full test, benign-val threshold",0.2699292089873807,0.5713355048859935,0.3666387959866221,0.32159781802420195,0.19305824014398146,,,,,${PROJECT_ROOT}/results/hyperparameters/paper_v1/B_neighbors_40

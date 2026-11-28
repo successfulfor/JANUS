@@ -1,0 +1,30 @@
+{
+  "method": "BM25",
+  "threshold": 5.906476998401546,
+  "threshold_rule": "score >= threshold; max Calibration F1; ties greatest threshold",
+  "probability_mapping": {
+    "slope": 1.334606850308834,
+    "intercept": -8.287950015995982,
+    "C": 1.0,
+    "class_weight": null,
+    "solver": "lbfgs",
+    "iterations": 16,
+    "slope_reversal": false
+  },
+  "calibration_metrics": {
+    "tp": 216,
+    "fp": 18,
+    "fn": 18,
+    "tn": 5832,
+    "precision": 0.9230769230769231,
+    "recall": 0.9230769230769231,
+    "f1": 0.9230769230769231
+  },
+  "evaluation_read": false,
+  "fitting_split": "training only",
+  "query_count": 13,
+  "BM25_k1": 1.5,
+  "BM25_b": 0.75,
+  "training_windows": 936,
+  "calibration_windows": 468
+}

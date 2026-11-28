@@ -1,0 +1,17 @@
+{
+  "values": {
+    "defaults_plus_RBAC": {
+      "native_any_finding": 0.0,
+      "benign_q85": 9.0,
+      "benign_q99": 10.0
+    },
+    "security_only": {
+      "native_any_finding": 0.0,
+      "benign_q85": 9.0,
+      "benign_q99": 9.0
+    }
+  },
+  "validation_nodes": 54,
+  "test_labels_used_for_selection": false,
+  "strict_greater": true
+}

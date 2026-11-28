@@ -1,0 +1,27 @@
+{
+  "method": "Full objective",
+  "threshold": 1.2524261474609375,
+  "threshold_rule": "score >= threshold; max Calibration F1; ties greatest threshold",
+  "probability_mapping": {
+    "slope": 1.193041354773756,
+    "intercept": -2.7246872476511204,
+    "C": 1.0,
+    "class_weight": null,
+    "solver": "lbfgs",
+    "iterations": 12,
+    "slope_reversal": false
+  },
+  "calibration_metrics": {
+    "tp": 154,
+    "fp": 90,
+    "fn": 80,
+    "tn": 5760,
+    "precision": 0.6311475409836066,
+    "recall": 0.6581196581196581,
+    "f1": 0.6443514644351465
+  },
+  "evaluation_read": false,
+  "model_sha256": "170fab61accffab70a75c9287d63fc9ddb99914bc0ac5da3e477aba29a9b00e6",
+  "selected_epoch": 50,
+  "score_definition": "max_chunk(z @ v)/T before native BCE affine head; same for all objectives"
+}

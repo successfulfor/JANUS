@@ -1,0 +1,313 @@
+{
+  "abstain_threshold": 0.5,
+  "best_validation_epoch": 50,
+  "encoder_inputs": {
+    "dynamic": "all ordered Sysdig events, chunked at 32; Audit omitted",
+    "static": "four-node effective permission graph; names/UIDs omitted"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 3.2722332239151,
+      "updates": 20,
+      "val": {
+        "candidates": 0,
+        "queries": 0
+      },
+      "val_evidence": {
+        "f1": 0.0,
+        "false_positive_types": {},
+        "fn": 0,
+        "fp": 0,
+        "pairs": 0,
+        "positive": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "threshold": 0.5,
+        "tn": 0,
+        "tp": 0
+      }
+    },
+    {
+      "epoch": 5,
+      "loss": 1.529412430524826,
+      "updates": 20,
+      "val": {
+        "candidates": 0,
+        "queries": 0
+      },
+      "val_evidence": {
+        "f1": 0.0,
+        "false_positive_types": {},
+        "fn": 0,
+        "fp": 0,
+        "pairs": 0,
+        "positive": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "threshold": 0.5,
+        "tn": 0,
+        "tp": 0
+      }
+    },
+    {
+      "epoch": 10,
+      "loss": 1.2693211555480957,
+      "updates": 20,
+      "val": {
+        "candidates": 0,
+        "queries": 0
+      },
+      "val_evidence": {
+        "f1": 0.0,
+        "false_positive_types": {},
+        "fn": 0,
+        "fp": 0,
+        "pairs": 0,
+        "positive": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "threshold": 0.5,
+        "tn": 0,
+        "tp": 0
+      }
+    },
+    {
+      "epoch": 15,
+      "loss": 0.4284615531563759,
+      "updates": 20,
+      "val": {
+        "candidates": 0,
+        "queries": 0
+      },
+      "val_evidence": {
+        "f1": 0.0,
+        "false_positive_types": {},
+        "fn": 0,
+        "fp": 0,
+        "pairs": 0,
+        "positive": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "threshold": 0.5,
+        "tn": 0,
+        "tp": 0
+      }
+    },
+    {
+      "epoch": 20,
+      "loss": 0.1834655448794365,
+      "updates": 20,
+      "val": {
+        "candidates": 0,
+        "queries": 0
+      },
+      "val_evidence": {
+        "f1": 0.0,
+        "false_positive_types": {},
+        "fn": 0,
+        "fp": 0,
+        "pairs": 0,
+        "positive": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "threshold": 0.5,
+        "tn": 0,
+        "tp": 0
+      }
+    },
+    {
+      "epoch": 25,
+      "loss": 0.13125776052474974,
+      "updates": 20,
+      "val": {
+        "candidates": 0,
+        "queries": 0
+      },
+      "val_evidence": {
+        "f1": 0.0,
+        "false_positive_types": {},
+        "fn": 0,
+        "fp": 0,
+        "pairs": 0,
+        "positive": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "threshold": 0.5,
+        "tn": 0,
+        "tp": 0
+      }
+    },
+    {
+      "epoch": 30,
+      "loss": 0.08999564237892628,
+      "updates": 20,
+      "val": {
+        "candidates": 0,
+        "queries": 0
+      },
+      "val_evidence": {
+        "f1": 0.0,
+        "false_positive_types": {},
+        "fn": 0,
+        "fp": 0,
+        "pairs": 0,
+        "positive": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "threshold": 0.5,
+        "tn": 0,
+        "tp": 0
+      }
+    },
+    {
+      "epoch": 35,
+      "loss": 0.05490769017487764,
+      "updates": 20,
+      "val": {
+        "candidates": 0,
+        "queries": 0
+      },
+      "val_evidence": {
+        "f1": 0.0,
+        "false_positive_types": {},
+        "fn": 0,
+        "fp": 0,
+        "pairs": 0,
+        "positive": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "threshold": 0.5,
+        "tn": 0,
+        "tp": 0
+      }
+    },
+    {
+      "epoch": 40,
+      "loss": 0.045975993387401104,
+      "updates": 20,
+      "val": {
+        "candidates": 0,
+        "queries": 0
+      },
+      "val_evidence": {
+        "f1": 0.0,
+        "false_positive_types": {},
+        "fn": 0,
+        "fp": 0,
+        "pairs": 0,
+        "positive": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "threshold": 0.5,
+        "tn": 0,
+        "tp": 0
+      }
+    },
+    {
+      "epoch": 45,
+      "loss": 0.034869288001209496,
+      "updates": 20,
+      "val": {
+        "candidates": 0,
+        "queries": 0
+      },
+      "val_evidence": {
+        "f1": 0.0,
+        "false_positive_types": {},
+        "fn": 0,
+        "fp": 0,
+        "pairs": 0,
+        "positive": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "threshold": 0.5,
+        "tn": 0,
+        "tp": 0
+      }
+    },
+    {
+      "epoch": 50,
+      "loss": 0.025168544612824917,
+      "updates": 20,
+      "val": {
+        "candidates": 0,
+        "queries": 0
+      },
+      "val_evidence": {
+        "f1": 0.0,
+        "false_positive_types": {},
+        "fn": 0,
+        "fp": 0,
+        "pairs": 0,
+        "positive": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "threshold": 0.5,
+        "tn": 0,
+        "tp": 0
+      }
+    }
+  ],
+  "metrics": {
+    "train": {
+      "evidence": {
+        "f1": 1.0,
+        "false_positive_types": {
+          "granted_but_not_used": 0,
+          "hard_same_resource_wrong_capability": 0,
+          "hard_same_verb_wrong_capability": 0,
+          "random_cross_permission": 0
+        },
+        "fn": 0,
+        "fp": 0,
+        "pairs": 12168,
+        "positive": 468,
+        "precision": 1.0,
+        "recall": 1.0,
+        "threshold": 0.5,
+        "tn": 11700,
+        "tp": 468
+      },
+      "retrieval": {
+        "candidates": 936,
+        "median_rank": 1.0,
+        "mrr": 1.0,
+        "queries": 13,
+        "recall_at_1": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0
+      }
+    },
+    "val": {
+      "evidence": {
+        "f1": 0.0,
+        "false_positive_types": {},
+        "fn": 0,
+        "fp": 0,
+        "pairs": 0,
+        "positive": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "threshold": 0.5,
+        "tn": 0,
+        "tp": 0
+      },
+      "retrieval": {
+        "candidates": 0,
+        "queries": 0
+      }
+    }
+  },
+  "model": "permission-graph-sysdig-dual-encoder-v5-hard-negative",
+  "training": {
+    "feature_version": "v5 command-level Kubernetes operation semantics without names or identities",
+    "hard_margin": 0.15,
+    "hard_negative_ratio": 0.5,
+    "objective": "symmetric multi-positive InfoNCE plus balanced pair BCE with max-over-chunks evidence and optional hard-negative margin",
+    "observable_negative_relations": 11700,
+    "observable_training_relations": 468,
+    "selection": "fixed final epoch; calibration/evaluation absent from this process",
+    "sysdig_observable_episodes": 936
+  }
+}

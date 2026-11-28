@@ -1,0 +1,33 @@
+{
+  "version": "fresh_static_rerun_v1",
+  "source": "${PROJECT_ROOT}/results/paired_static_runtime_full_v3",
+  "tools": [
+    "KubeLinter 0.7.6 default checks",
+    "Kubescape 4.0.11 offline NSA"
+  ],
+  "fresh_scans": true,
+  "GT_changed": false,
+  "training_updates": 0,
+  "B_loaded": false,
+  "snapshot_reconstructed": false,
+  "risk_score_changed": false,
+  "static_to_node_adapter": "distinct failed controls on verified actor Pod, ServiceAccount, bound Roles and Bindings; maximum over causally observed contexts",
+  "operating_points_reported_together": [
+    "native any failed actor check, score>0",
+    "benign validation higher-q85",
+    "benign validation higher-q99"
+  ],
+  "test_based_parameter_selection": false,
+  "test_explored_previously": true,
+  "no_claim_of_equal_dataset_size_or_historical_B_score_reproduction": true,
+  "input_hashes": {
+    "${PROJECT_ROOT}/results/paired_static_runtime_full_v3/common_processes_frozen.jsonl": "a7cd92e3295a865752b673c9abaf98d85420c58caf99449156568ad732236633",
+    "${PROJECT_ROOT}/results/paired_static_runtime_full_v3/node_ground_truth.jsonl": "27737feeb7ba9dcf49ae0a1b18daccea0b74322d28004de6ce0a7b0ee199fe6d",
+    "${PROJECT_ROOT}/results/paired_static_runtime_full_v3/dataset/graph.sqlite": "e4915e21328d208ddbcb925b09491ca8bc4e292a8fac55a6d9797fdbe22d3b53",
+    "${PROJECT_ROOT}/data/paired_static_runtime_full_v3/executions.jsonl": "ba3835d7d2817f572b86e3f537efb530c127aefac5baf48cf6d46b8d4f4e69e3",
+    "${PROJECT_ROOT}/data/paired_static_runtime_full_v3/progress.json": "b461f4609c426cfe43650ad39988101b936b8a764f895f545248f0a1f535451d",
+    "${PROJECT_ROOT}/baselines/static_tools/kube-linter": "ec00b7a871fe575fdada7e2e4e1fdb61f75693b76ba978d4c577f82a6bd0affa",
+    "${PROJECT_ROOT}/baselines/static_tools/kubescape": "9f3fd186dfddd9147668b520a0ca7a513e1ff74ee399047c91d29420b0e5c0a9",
+    "${PROJECT_ROOT}/baselines/static_tools/kubescape_rules_v2/nsa.json": "80e23ca99be3e5bb0f80d968b32ae27b7dada39f9b12b9e3abffea8680ac7737"
+  }
+}

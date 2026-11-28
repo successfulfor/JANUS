@@ -1,0 +1,76 @@
+{
+  "components": [
+    {
+      "component": 1,
+      "windows": 936,
+      "groups": 468,
+      "variants": {
+        "kubectl:credential": 468,
+        "kubectl:direct": 468
+      },
+      "positive_families": [
+        "admission_webhook",
+        "binding_expansion",
+        "csr_certificate",
+        "impersonation",
+        "kubelet_proxy",
+        "namespace_modification",
+        "node_modification",
+        "persistent_volume",
+        "pod_exec",
+        "role_rule_expansion",
+        "secret_access",
+        "serviceaccount_token",
+        "workload_mutation"
+      ]
+    },
+    {
+      "component": 2,
+      "windows": 468,
+      "groups": 234,
+      "variants": {
+        "https:credential": 468
+      },
+      "positive_families": [
+        "admission_webhook",
+        "binding_expansion",
+        "csr_certificate",
+        "impersonation",
+        "kubelet_proxy",
+        "namespace_modification",
+        "node_modification",
+        "persistent_volume",
+        "pod_exec",
+        "role_rule_expansion",
+        "secret_access",
+        "serviceaccount_token",
+        "workload_mutation"
+      ]
+    },
+    {
+      "component": 3,
+      "windows": 468,
+      "groups": 234,
+      "variants": {
+        "https:direct": 468
+      },
+      "positive_families": [
+        "admission_webhook",
+        "binding_expansion",
+        "csr_certificate",
+        "impersonation",
+        "kubelet_proxy",
+        "namespace_modification",
+        "node_modification",
+        "persistent_volume",
+        "pod_exec",
+        "role_rule_expansion",
+        "secret_access",
+        "serviceaccount_token",
+        "workload_mutation"
+      ]
+    }
+  ],
+  "unit": "predeclared positive/control execution pair; not all clients sharing a fixture",
+  "fixture_scope": "Same versioned static fixture may appear across splits; no claim of unseen identity/configuration generalization"
+}

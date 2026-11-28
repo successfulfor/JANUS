@@ -1,0 +1,316 @@
+{
+  "created": "2026-11-23T00:14:19.890951+08:00",
+  "runs": [
+    {
+      "id": "full_s42",
+      "weights": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "phase": "ablation",
+      "description": "Full objective",
+      "seed": 42,
+      "margin": 0.15
+    },
+    {
+      "id": "no_multi_s42",
+      "weights": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "phase": "ablation",
+      "description": "w/o contrastive loss",
+      "seed": 42,
+      "margin": 0.15
+    },
+    {
+      "id": "no_bce_s42",
+      "weights": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "phase": "ablation",
+      "description": "w/o binary matching loss",
+      "seed": 42,
+      "margin": 0.15
+    },
+    {
+      "id": "no_rank_s42",
+      "weights": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "phase": "ablation",
+      "description": "w/o ranking loss",
+      "seed": 42,
+      "margin": 0.15
+    },
+    {
+      "id": "multi_0p25_s42",
+      "weights": [
+        0.25,
+        1.0,
+        1.0
+      ],
+      "phase": "weight",
+      "description": "lambda_multi=0.25",
+      "seed": 42,
+      "margin": 0.15
+    },
+    {
+      "id": "multi_0p5_s42",
+      "weights": [
+        0.5,
+        1.0,
+        1.0
+      ],
+      "phase": "weight",
+      "description": "lambda_multi=0.5",
+      "seed": 42,
+      "margin": 0.15
+    },
+    {
+      "id": "multi_2p0_s42",
+      "weights": [
+        2.0,
+        1.0,
+        1.0
+      ],
+      "phase": "weight",
+      "description": "lambda_multi=2.0",
+      "seed": 42,
+      "margin": 0.15
+    },
+    {
+      "id": "bce_0p25_s42",
+      "weights": [
+        1.0,
+        0.25,
+        1.0
+      ],
+      "phase": "weight",
+      "description": "lambda_bce=0.25",
+      "seed": 42,
+      "margin": 0.15
+    },
+    {
+      "id": "bce_0p5_s42",
+      "weights": [
+        1.0,
+        0.5,
+        1.0
+      ],
+      "phase": "weight",
+      "description": "lambda_bce=0.5",
+      "seed": 42,
+      "margin": 0.15
+    },
+    {
+      "id": "bce_2p0_s42",
+      "weights": [
+        1.0,
+        2.0,
+        1.0
+      ],
+      "phase": "weight",
+      "description": "lambda_bce=2.0",
+      "seed": 42,
+      "margin": 0.15
+    },
+    {
+      "id": "rank_0p25_s42",
+      "weights": [
+        1.0,
+        1.0,
+        0.25
+      ],
+      "phase": "weight",
+      "description": "lambda_rank=0.25",
+      "seed": 42,
+      "margin": 0.15
+    },
+    {
+      "id": "rank_0p5_s42",
+      "weights": [
+        1.0,
+        1.0,
+        0.5
+      ],
+      "phase": "weight",
+      "description": "lambda_rank=0.5",
+      "seed": 42,
+      "margin": 0.15
+    },
+    {
+      "id": "rank_2p0_s42",
+      "weights": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "phase": "weight",
+      "description": "lambda_rank=2.0",
+      "seed": 42,
+      "margin": 0.15
+    },
+    {
+      "id": "full_s43",
+      "weights": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "phase": "replicate",
+      "description": "Full objective",
+      "seed": 43,
+      "margin": 0.15
+    },
+    {
+      "id": "bce_0p25_s43",
+      "weights": [
+        1.0,
+        0.25,
+        1.0
+      ],
+      "phase": "replicate",
+      "description": "lambda_bce=0.25",
+      "seed": 43,
+      "margin": 0.15
+    },
+    {
+      "id": "full_s44",
+      "weights": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "phase": "replicate",
+      "description": "Full objective",
+      "seed": 44,
+      "margin": 0.15
+    },
+    {
+      "id": "bce_0p25_s44",
+      "weights": [
+        1.0,
+        0.25,
+        1.0
+      ],
+      "phase": "replicate",
+      "description": "lambda_bce=0.25",
+      "seed": 44,
+      "margin": 0.15
+    },
+    {
+      "id": "margin_0p05_s42",
+      "weights": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "phase": "margin",
+      "description": "margin=0.05",
+      "seed": 42,
+      "margin": 0.05
+    },
+    {
+      "id": "margin_0p3_s42",
+      "weights": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "phase": "margin",
+      "description": "margin=0.3",
+      "seed": 42,
+      "margin": 0.3
+    }
+  ],
+  "defaults": {
+    "epochs": 50,
+    "batch_size": 24,
+    "dim": 128,
+    "temperature": 0.12,
+    "learning_rate": 0.001,
+    "hard_negative_ratio": 0.5,
+    "hard_margin": 0.15,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001
+  },
+  "max_workers": 4,
+  "primary_fits": 13,
+  "total_fits": 19,
+  "primary_seed": 42,
+  "replicate_seeds": [
+    43,
+    44
+  ],
+  "splits": [
+    {
+      "split": "training",
+      "windows": 936,
+      "execution_groups": 468,
+      "unique_features": 61,
+      "positive_windows": 468,
+      "queries": 13,
+      "pairs": 12168,
+      "positive_pairs": 468,
+      "negative_pairs": 11700,
+      "token_count": 198006,
+      "oov_tokens": 0,
+      "variants": "kubectl:credential;kubectl:direct"
+    },
+    {
+      "split": "calibration",
+      "windows": 468,
+      "execution_groups": 234,
+      "unique_features": 31,
+      "positive_windows": 234,
+      "queries": 13,
+      "pairs": 6084,
+      "positive_pairs": 234,
+      "negative_pairs": 5850,
+      "token_count": 10509,
+      "oov_tokens": 936,
+      "variants": "https:credential"
+    },
+    {
+      "split": "evaluation",
+      "windows": 468,
+      "execution_groups": 234,
+      "unique_features": 41,
+      "positive_windows": 234,
+      "queries": 13,
+      "pairs": 6084,
+      "positive_pairs": 234,
+      "negative_pairs": 5850,
+      "token_count": 9561,
+      "oov_tokens": 936,
+      "variants": "https:direct"
+    }
+  ],
+  "feature_disjoint": true,
+  "features_checked_with": "actual Training-only positive-window vocabulary and real sequence_batch tensors",
+  "selection": "fixed final epoch 50; no Calibration/Evaluation checkpoint/weight selection",
+  "primary_score": "max_chunk(normalized graph dot sequence)/T; identical for all neural objectives",
+  "threshold": "each method independently max Calibration F1; exact ties choose greatest threshold; score >= threshold",
+  "probability": "same Calibration-only logistic mapping C=1 for each neural variant; native no-BCE probabilities N/A",
+  "catalog": "13 actual encoded permission meanings; one Training-granted representative each; no artificial duplication to 65 queries",
+  "labels": "positive only for the controlled target capability on Audit-verified positive operation; successful non-target controls negative for all queries",
+  "negative_note": "cross-query negatives concern the intended controlled capability meaning; no unique authorization-path attribution is asserted",
+  "split_scope": "predeclared positive/control execution pairs held intact; shared round/family fixtures across parts permitted; held-out HTTPS executor, not unseen Workload/ServiceAccount identities",
+  "no_B_change": true,
+  "no_paper_change": true,
+  "no_Figure5_change": true,
+  "stages": [
+    "full_objective_and_lexical_comparison",
+    "loss_ablation",
+    "weight_scan",
+    "predeclared_seed_replications",
+    "optional_margin"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "events": 775044,
+  "checkpoints": [
+    155009,
+    310018,
+    465026,
+    620035,
+    775044
+  ],
+  "pairs": 6,
+  "order": [
+    [
+      "permission",
+      "runtime"
+    ],
+    [
+      "runtime",
+      "permission"
+    ],
+    [
+      "runtime",
+      "permission"
+    ],
+    [
+      "permission",
+      "runtime"
+    ],
+    [
+      "runtime",
+      "permission"
+    ],
+    [
+      "permission",
+      "runtime"
+    ]
+  ],
+  "cpu": 0,
+  "threads": 1,
+  "seed": 42,
+  "runs": [
+    [
+      "legacy_dualview_round_11",
+      264426
+    ],
+    [
+      "legacy_dualview_round_12",
+      245305
+    ],
+    [
+      "legacy_dualview_round_13",
+      265313
+    ]
+  ],
+  "data": "${PROJECT_ROOT}/data/legacy_orthrus_native_provenance_observed_actor_full_v1",
+  "event_order_sha256": "804d803d3066e235bebd5f20a4489da8973dfe67e2c2c8bf776e633af7125ff4",
+  "database_stat": [
+    7248674816,
+    1791466013162183466
+  ],
+  "files_sha256": {
+    "${PROJECT_ROOT}/src/native_node_detection.py": "a8100da77665a02493d486c0a7586b347dbee4e06f16ab0863007bb18aa722b2",
+    "${PROJECT_ROOT}/src/paper_rigor_supplement.py": "bac749e304f65fa7d0206dc3c77e8a7af7c3ab0217eebdd2911b22890517bc12",
+    "${PROJECT_ROOT}/src/benchmark_best_permission.py": "2b978724a0b2ea9f08b9ca1e85bbd75bdeec5ebcdd620851ad687c5f2635a7b6",
+    "${PROJECT_ROOT}/src/causal_permission_prefix.py": "c370f64e5fcbb0855ca12414e19d1ce0d30cf1fce28738786a59cd992831e388",
+    "${PROJECT_ROOT}/baselines/orthrus/src/encoders.py": "1ae9103753b7e1af44b8dbea27493648039ddd5724c9eac49f5499aba4e06f2d",
+    "${PROJECT_ROOT}/baselines/orthrus/src/decoders.py": "c9437b9d2aabe690d85ca50f5680b2faeee354d871924848aa2b125c8eb26f36",
+    "${PROJECT_ROOT}/baselines/orthrus/src/temporal.py": "4e9d4e4ad3c225b7e99c79ae6315d783c18a07ad1dcf8ba6f6e46c2984146a25",
+    "${PROJECT_ROOT}/results/rq4_event_scaling_20261120/scripts/plot_figure5.py": "0a5eeae1805982638f4332dc1e22f7900f70acd97e3aecfc705b6bcad7250b7a",
+    "${PROJECT_ROOT}/results/rq4_event_scaling_20261120/scripts/report_scaling.py": "81493132a0513ed3a0f0baa8e1a72a0780e93145d65021e65debff514af401db",
+    "${PROJECT_ROOT}/results/rq4_event_scaling_20261120/scripts/measure_scaling.py": "4e8c8e07c2a8a866f380b49ccbb63820feb9630cdcc06c79ed8d9004e13f87d0",
+    "${PROJECT_ROOT}/results/rq4_event_scaling_20261120/scripts/test_scaling.py": "7bf8cf9d62676bcbba1b0b5bb57bc17cf50799dae314ec89d9e6c43671c585f7",
+    "${PROJECT_ROOT}/results/full_experiment/newA_observable_history_edge_matched_full_v1/runtime_only.pt": "a1374e1e6ef5305271f7067dd063e515dffb3592c7e4a779133f9b876a9b03f8",
+    "${PROJECT_ROOT}/results/full_experiment/newA_observable_history_edge_matched_full_v1/attributes.word2vec": "ef965451f659a2d1d47757554ba9e5ea9b6e3f073b5372b42091098c3707eda6",
+    "${PROJECT_ROOT}/results/full_experiment/newA_observable_history_edge_matched_full_v1/experiment_contract.json": "07899d7a01005821df607950e7e724c6ef16361740bdc840e26e221231ebb3ef",
+    "${PROJECT_ROOT}/results/paper_rigor_v2/performance/runtime_1.json": "43b208e1a14c47eb0421dd43b6053fb5297b4b639e73c874dd7e38faa84e59d5",
+    "${PROJECT_ROOT}/results/paper_rigor_v2/performance/runtime_2.json": "4cdc5fdfb8dab74c820fbe97bab05981b6940708f657963603156279219a9f8d",
+    "${PROJECT_ROOT}/results/paper_rigor_v2/performance/runtime_3.json": "70ef263c1a50b05be2a9df0370ab514e137bfc7714fed4f0d657f943b33008fc",
+    "${PROJECT_ROOT}/results/paper_rigor_v2/performance/runtime_4.json": "04d35dafd76c61f8cd19e80f2c77ffb456c1543d80b5c67b17f408269467892d",
+    "${PROJECT_ROOT}/results/paper_rigor_v2/performance/runtime_5.json": "0b83c28582b31f40c0dabd5b0f8d750947663966d90e239b279204420ff40972",
+    "${PROJECT_ROOT}/results/paper_rigor_v2/performance/runtime_6.json": "4d35e92306e61d601ef504241419a06c853a88fb8d600142bf90455fee4a2674",
+    "${PROJECT_ROOT}/results/full_experiment/observed_actor_prior_source_full_v1/permission_causal_prior_source.pt": "7a9700d1069fd3e9ed86957ccb6d60a3f16fa0321103c3a62b289165d44d8b54",
+    "${PROJECT_ROOT}/results/full_experiment/observed_actor_prior_source_full_v1/attributes.word2vec": "9709732de094ef59aad3fd43572356e2f75a363e87a807c3f2eb0bb90bf6e8d5",
+    "${PROJECT_ROOT}/results/full_experiment/observed_actor_prior_source_full_v1/experiment_contract.json": "0783f9b023821a8987c91737ea43e5e637743d051ab2c1bdea964c17b3c9caed",
+    "${PROJECT_ROOT}/results/paper_rigor_v2/performance/permission_1.json": "c4b50516259da1084c8768d20b99e59ccf9d8f2f76dd4b3753d35012d674410b",
+    "${PROJECT_ROOT}/results/paper_rigor_v2/performance/permission_2.json": "e38f1d13c0d8882d6750c116db8bf65265803ca69c4669f72878d61ba8711aeb",
+    "${PROJECT_ROOT}/results/paper_rigor_v2/performance/permission_3.json": "85f2e6b9c30b26cf0a9e104eb1e9c9d375fef8fa16bfb3b8dee19640cadc33ff",
+    "${PROJECT_ROOT}/results/paper_rigor_v2/performance/permission_4.json": "196df6b9c2dda9d86262a4a38f65409b6e03403a33d3799cb35e1821cea052cb",
+    "${PROJECT_ROOT}/results/paper_rigor_v2/performance/permission_5.json": "afd5abf2c941c52853f8cdc769725419098b592429d4980fcd039ef9ecf8c027",
+    "${PROJECT_ROOT}/results/paper_rigor_v2/performance/permission_6.json": "93a934ef9c50e6771c913b3d5f46caefb28eb35645a2b9a8c4a0c8ab47204aa6",
+    "${PROJECT_ROOT}/data/legacy_orthrus_native_provenance_observed_actor_full_v1/dataset_contract.json": "346887fe4886ef26c5cfae5ab812d3f63a4b49f240885074226b7ec45a6ff9c4",
+    "${PROJECT_ROOT}/results/paper_rigor_v2/performance/summary.json": "11614d21e23e554e67bf28f8f0845381ab433a45f9f390aaa3da47b8d1331640",
+    "${PROJECT_ROOT}/results/paper_rigor_v2/performance/order.json": "851c155fb16d01b4bbe13a956b1463b5cf57e499e536fb937a0e353fc0fd1a23",
+    "${PROJECT_ROOT}/results/rq4_matched_overhead_20261123/sources/full.py": "eb94ebd88619c6f9be36bbaf03124f3549c2360b72e41025b05efacbf53f3bc2",
+    "${PROJECT_ROOT}/results/rq4_matched_overhead_20261123/sources/off_forward.py": "58950ecb988925e230f4d930b38109bbb9368b6770ae65e56dc1bb3abc00e4fc",
+    "${PROJECT_ROOT}/results/rq4_matched_overhead_20261123/sources/off_measured.py": "970957d78149538dcfa22198a0ad59e9fa00d64136873e091b8c57809f7d35ec",
+    "${PROJECT_ROOT}/results/rq4_matched_overhead_20261123/sources/full_measured.py": "374e10f0764e91b08368132bb78781c68335cc18a3e25fcc7312e59aab1eb60d",
+    "${PROJECT_ROOT}/results/rq4_matched_overhead_20261123/sources/off.py": "5f1a5e4feb4e422c33d60fd150577f6c656ffc04f446654e8f031b75cd33e8b3",
+    "${PROJECT_ROOT}/results/rq4_matched_overhead_20261123/scripts/report_matched.py": "4db5822251ac7a6a3be979ae2f92eb496f25acf6d3cc97332107cd35db7ba2a3",
+    "${PROJECT_ROOT}/results/rq4_matched_overhead_20261123/scripts/test_matched.py": "45d1e044556b8c512a1ec4f5592cb931108707c601f0af5e18d6e39b1b9b19da",
+    "${PROJECT_ROOT}/results/rq4_matched_overhead_20261123/scripts/measure_matched.py": "a92e222ddb2782ab67d2305c08a6e52bb69ef43e4023c53d350d543f40fa8c27",
+    "${PROJECT_ROOT}/results/rq4_matched_overhead_20261123/scripts/matched.py": "a24200ae9274e9207eff91985f2bbe1bf637bfd149a2b193aede9e15b6453c4a"
+  },
+  "checkpoint": "${PROJECT_ROOT}/results/full_experiment/observed_actor_prior_source_full_v1/permission_causal_prior_source.pt",
+  "word2vec": "${PROJECT_ROOT}/results/full_experiment/observed_actor_prior_source_full_v1/attributes.word2vec",
+  "edge_width": 4,
+  "node_width": 128,
+  "scope": "fixed JANUS backbone efficiency ablation; NOT independently trained Runtime-only detection result",
+  "off": "same retained weights; bypass permission projection/gate/residual and remove permission SQL blobs/context updates; no 128-wide zero padding",
+  "timing": "validation replay including evidence reads/state work; excludes imports/load/first-val-run warmup and association precompute",
+  "rss": "whole fresh process cumulative ru_maxrss; same model assets retained in both arms, not minimal unloaded deployment RSS",
+  "checkpoints_note": "20-80% exact committed-edge count inside unchanged batches, including that batch forward; 100% includes finalization",
+  "environment": {
+    "python": "3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]",
+    "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+    "packages": {
+      "torch": "2.9.1+cpu",
+      "torch-geometric": "2.7.0",
+      "numpy": "2.4.3",
+      "gensim": "4.4.0",
+      "scipy": "1.17.1"
+    },
+    "page_cache": "warm/uncontrolled; not cold-cache",
+    "cpu_affinity": "fixed core, not isolated",
+    "load_average": [
+      0.27,
+      0.72,
+      1.23
+    ]
+  },
+  "no_training": true,
+  "no_GT_or_test": true,
+  "no_original_result_changes": true,
+  "instrumentation": "same per-event callback and nonoverlapping stage timers; fusion timer nested in forward, never added twice"
+}

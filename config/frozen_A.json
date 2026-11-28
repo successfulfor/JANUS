@@ -1,0 +1,35 @@
+{
+  "checkpoint": "results/full_experiment/association_prefix_observed_actor_v1/model.pt",
+  "sha256": "6dc61486955e976912358c1b45ab132bce2ff95f46ba2b826bc3756f8994edcb",
+  "metadata": {
+    "dim": 128,
+    "temperature": 0.12,
+    "evidence_scale": 2.3944003582000732,
+    "evidence_bias": -1.2842122316360474,
+    "score_version": "v4_bce_global_max_chunk_v1",
+    "abstain_threshold": 0.019360452994181463,
+    "feature_version": "v5",
+    "prefix_actor_policy": "observed_process_v1"
+  },
+  "training_contract": {
+    "arguments": {
+      "batch_size": 24,
+      "device": "cpu",
+      "dim": 128,
+      "epochs": 50,
+      "hard_margin": 0.15,
+      "hard_negative_ratio": 0.5,
+      "learning_rate": 0.001,
+      "output_dir": "results/full_experiment/association_prefix_observed_actor_v1",
+      "pair_dir": "data/full_experiment/association_prefix_observed_actor_v1",
+      "seed": 42,
+      "temperature": 0.12,
+      "validation_only": true
+    },
+    "bce_score": "max_chunk(z @ v / temperature)",
+    "ranking_score": "unscaled cosine; contrastive logits multiplied by temperature",
+    "test_evaluated": false,
+    "version": "v4_bce_temperature_consistent_v2"
+  },
+  "selection": "best validation association F1 then Recall@10 and MRR, epoch 25; validation used for selection"
+}

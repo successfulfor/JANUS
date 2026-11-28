@@ -1,0 +1,27 @@
+{
+  "tools": {
+    "kube-linter": {
+      "version": "v0.7.6",
+      "url": "https://github.com/stackrox/kube-linter/releases/download/v0.7.6/kube-linter-linux",
+      "sha256": "ec00b7a871fe575fdada7e2e4e1fdb61f75693b76ba978d4c577f82a6bd0affa"
+    },
+    "kubescape": {
+      "version": "v4.0.11",
+      "url": "https://github.com/kubescape/kubescape/releases/download/v4.0.11/kubescape_4.0.11_linux_amd64",
+      "sha256": "9f3fd186dfddd9147668b520a0ca7a513e1ff74ee399047c91d29420b0e5c0a9"
+    }
+  },
+  "rules": {
+    "controls-config.json": "70bfc14c58e9d43e8ebac73deb94afd74953dfe61758c66660e5e8a352b3f9f8",
+    "controls-inputs.json": "6b78fae941db97d00780898da40581168303985e6dae0c74799f2c0a6ff5a8b6",
+    "exceptions.json": "d0b662af82db3fd6b2d8a242e1c7a46f47941ac7c298c2525481f817d928ddc3",
+    "attack_tracks.json": "80f3db3161aee990a8bab7fa0261576123fb7acf9654c595e7a47bdab339a6bb",
+    "nsa.json": "80e23ca99be3e5bb0f80d968b32ae27b7dada39f9b12b9e3abffea8680ac7737"
+  },
+  "A_sha256": "6dc61486955e976912358c1b45ab132bce2ff95f46ba2b826bc3756f8994edcb",
+  "source_code_sha256": "b17325c9e7e16cea9055615700b49723a00ddf8d028bfcd6430ecf7166c79407",
+  "backbone_code_sha256": "a8100da77665a02493d486c0a7586b347dbee4e06f16ab0863007bb18aa722b2",
+  "GT_manifest_sha256": "6d686337178972d28804195946a5e06606da16978a43c8e762918ca64ec1c3fc",
+  "phase_annotation_edges_masked": 0,
+  "source_runs_verified": 299
+}

@@ -1,0 +1,69 @@
+{
+  "methods": [
+    {
+      "method": "THREATRACE",
+      "checkpoint": "results/runtime_comparison_full_v2/threatrace/best.pt",
+      "checkpoint_sha256": "751ce049e8cf4096617482e3df3f3cb30dd7eb02c93d07ddc71c5bd9f31d5733",
+      "score_source": "results/runtime_comparison_full_v2/threatrace/test_scores.jsonl",
+      "scoring": "official-core adapted-v2 score policy; no permission input",
+      "direction": "larger is more anomalous; no transformation",
+      "threshold_rule": "score > existing benign-validation threshold",
+      "inference_performed_for_export": false
+    },
+    {
+      "method": "MAGIC",
+      "checkpoint": "results/runtime_comparison_full_v2/magic/best.pt",
+      "checkpoint_sha256": "561f244fd4b973716941f6baeeb7fc9b88b9b7c1fd513a6e48319588b70cc4e9",
+      "score_source": "results/runtime_comparison_full_v2/magic/test_scores.jsonl",
+      "scoring": "official-core adapted-v2 score policy; no permission input",
+      "direction": "larger is more anomalous; no transformation",
+      "threshold_rule": "score > existing benign-validation threshold",
+      "inference_performed_for_export": false
+    },
+    {
+      "method": "KAIROS",
+      "checkpoint": "results/runtime_comparison_full_v2/kairos/best.pt",
+      "checkpoint_sha256": "47d0238d750b0f92682ccfdb54da719e96ce6d07bfe3140dac54f3a8713976fa",
+      "score_source": "results/runtime_comparison_full_v2/kairos/test_scores.jsonl",
+      "scoring": "official-core adapted-v2 score policy; no permission input",
+      "direction": "larger is more anomalous; no transformation",
+      "threshold_rule": "score > existing benign-validation threshold",
+      "inference_performed_for_export": false
+    },
+    {
+      "method": "FLASH",
+      "checkpoint": "results/runtime_comparison_full_v2/flash/best.pt",
+      "checkpoint_sha256": "ea31be476ff7d13110f7df4a826882ac37a9fc9ef5dc207f0e699fba91e5ee66",
+      "score_source": "results/runtime_comparison_full_v2/flash/test_scores.jsonl",
+      "scoring": "official-core adapted-v2 score policy; no permission input",
+      "direction": "larger is more anomalous; no transformation",
+      "threshold_rule": "score > existing benign-validation threshold",
+      "inference_performed_for_export": false
+    },
+    {
+      "method": "ORTHRUS",
+      "checkpoint": "results/full_experiment/newA_observable_history_edge_matched_full_v1/runtime_only.pt",
+      "checkpoint_sha256": "a1374e1e6ef5305271f7067dd063e515dffb3592c7e4a779133f9b876a9b03f8",
+      "score_source": "results/full_experiment/newA_observable_history_edge_matched_full_v1/runtime_only_nodes.jsonl",
+      "scoring": "original incident-edge max; NOT the internal runtime-only ablation",
+      "direction": "larger is more anomalous; no transformation",
+      "threshold_rule": "score > existing benign-validation threshold",
+      "inference_performed_for_export": false
+    },
+    {
+      "method": "Our method",
+      "checkpoint": "results/full_experiment/observed_actor_prior_source_full_v1/permission_causal_prior_source.pt",
+      "checkpoint_sha256": "7a9700d1069fd3e9ed86957ccb6d60a3f16fa0321103c3a62b289165d44d8b54",
+      "score_source": "results/diagnostics/best_vs_fine_full_errors_v1/best_nodes.jsonl",
+      "scoring": "same frozen permission B, incident max plus causal creation-time inheritance; matches paper 0.3247",
+      "direction": "larger is more anomalous; no transformation",
+      "threshold_rule": "score > existing benign-validation threshold",
+      "inference_performed_for_export": false
+    }
+  ],
+  "population": "data/legacy_direct_provenance_gt_v1/node_ground_truth.jsonl",
+  "positive_label": 1,
+  "filtering": "assert every method contains EVERY GT node, then export this fixed population; never method intersection",
+  "existing_AUPRC_definition": "average_precision_score, not trapezoidal auc(recall,precision)",
+  "PR_curve_thresholds": "all unique observed continuous scores; NOT detector threshold tuning"
+}

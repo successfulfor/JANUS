@@ -1,0 +1,27 @@
+{
+  "method": "JANUS",
+  "threshold": 1.7348694801330566,
+  "threshold_rule": "score >= threshold; max Calibration F1; ties greatest threshold",
+  "probability_mapping": {
+    "slope": 1.7074144484938623,
+    "intercept": -3.0752646007434015,
+    "C": 1.0,
+    "class_weight": null,
+    "solver": "lbfgs",
+    "iterations": 13,
+    "slope_reversal": false
+  },
+  "calibration_metrics": {
+    "tp": 216,
+    "fp": 0,
+    "fn": 18,
+    "tn": 5850,
+    "precision": 1.0,
+    "recall": 0.9230769230769231,
+    "f1": 0.96
+  },
+  "evaluation_read": false,
+  "model_sha256": "472f1f33c124fb8c3226202eaa72c834bbde259b5804edcc3334aa62cc47b3da",
+  "selected_epoch": 50,
+  "score_definition": "max_chunk(z @ v)/T before native BCE affine head; same for all objectives"
+}

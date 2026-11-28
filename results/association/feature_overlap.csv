@@ -1,0 +1,4 @@
+split_a,split_b,shared_encoded_sequences,shared_raw_windows
+training,calibration,0,0
+training,evaluation,0,0
+calibration,evaluation,0,0

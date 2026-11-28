@@ -1,0 +1,38 @@
+{
+  "steps": 1000,
+  "weights": {
+    "multi": 0.25,
+    "bce": 1.0,
+    "rank": 1.0
+  },
+  "sample_trace_sha256": "6b0b9fa8b106982b78ab5d3f2cbb4772fc74e998f98de92fb06f2969aa9abd55",
+  "gradient_probes": 11,
+  "ranking_nonzero_batch_fraction": 0.564,
+  "gradient_scope": "shared encoder parameters, before clipping; first batch of epoch1 and every5 epochs",
+  "terms": {
+    "multi": {
+      "mean": 0.6184921350069345,
+      "min": 0.02190752699971199,
+      "max": 2.6111397743225098,
+      "p05": 0.0499312587082386,
+      "p95": 2.077783596515652,
+      "std": 0.6001176335559233
+    },
+    "bce": {
+      "mean": 0.19349598408583552,
+      "min": 0.010797700844705105,
+      "max": 1.7766858339309692,
+      "p05": 0.022349181678146125,
+      "p95": 0.5698777675628661,
+      "std": 0.1752301090853362
+    },
+    "rank": {
+      "mean": 0.02504499015964757,
+      "min": 0.0,
+      "max": 0.14901959896087646,
+      "p05": 0.0,
+      "p95": 0.09253327958285802,
+      "std": 0.033032523958009895
+    }
+  }
+}
